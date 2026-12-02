@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.6.6](https://github.com/gravity-ui/unipika/compare/v5.6.5...v5.6.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* configure trusted publishing ([#71](https://github.com/gravity-ui/unipika/issues/71)) ([0f84270](https://github.com/gravity-ui/unipika/commit/0f8427048f96b854beff75a4f5b747f9c94b2601))
+
 ## [5.6.5](https://github.com/gravity-ui/unipika/compare/v5.6.4...v5.6.5) (2026-09-23)
 
 
